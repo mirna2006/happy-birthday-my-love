@@ -1,0 +1,53 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body {
+    background-image: url('backgrounds/main-background1.jpg');
+    
+}
+h1 {
+    margin-bottom: 20px;
+    padding: 20px;
+    margin-top: 10px;
+    text-align: center;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-style: italic;
+    color: rgb(102, 13, 111);
+}
+img {
+    display: block;
+    border-radius: 15px;
+    margin: auto;
+
+}
+button {
+    width: 25%;
+    margin: 10px;
+    padding: 10px;
+    background-color: rgb(224, 99, 183);
+    border-radius: 15px;
+    box-shadow: 5px 5px;
+
+}
+button:hover {
+    transform: scale(1.1);
+    cursor: pointer;
+    background-color: rgb(105, 45, 85);
+}
+.gift {
+    padding: 10px;
+}
+button {
+    display: block;
+  margin: auto;
+    width: 200px;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    
+}
+a {
+    color: white;
+    text-decoration: none;
+}
+
